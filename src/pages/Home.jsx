@@ -16,9 +16,8 @@ import facebookLogo from '../../public/facebook.png'
 export default function Home() {
   const professions = [
     'Python Developer',
-    'Full-Stack Developer (Beginner–Intermediate)',
+    'Python Full-Stack Developer (Beginner–Intermediate)',
     "Flask & Django Developer",
-    'Frontend Developer (HTML, CSS, JavaScript, Bootstrap)',
   ]
 
   const quickLinks = [
@@ -90,7 +89,7 @@ export default function Home() {
 
           {/* Typing Animated Text */}
           <p className="typing-effect">
-            Python FullStack Developer | Software Developer | Frontend Developer
+            Python Developer | Software Developer | Full Stack Developer
           </p>
 
           {/* Profession Tags */}
@@ -106,7 +105,7 @@ export default function Home() {
           <motion.div className="info-cards">
             {[
               { label: '📍 Location', value: 'Pune, Maharashtra, India' },
-              { label: '💼 Expertise', value: 'Python, Problem Solving' },
+              { label: '💼 Expertise', value: 'Python, Django, Flask, Problem Solving' },
               { label: '📧 Contact', value: 'nishantjadhav1907@gmail.com' },
             ].map((info, i) => (
               <motion.div key={i} whileHover={{ y: -4, scale: 1.05 }} transition={{ type: 'spring', stiffness: 250 }} className="info-card">
