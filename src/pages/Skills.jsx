@@ -12,6 +12,7 @@ const SKILLS = [
   { name: "Flask", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" },
   { name: "Django", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" },
   { name: "Numpy", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-plain-wordmark.svg" },
+  { name: "DRF", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/djangorest/djangorest-line-wordmark.svg" }
   
 ];
 
@@ -21,8 +22,8 @@ const ROWS = [
   [
     { title: "Programming Languages", items: ["Python", "Basic Java"] },
     { title: "Web Technologies", items: ["HTML", "CSS", "JavaScript", "BootStrap"] },
-    { title: "Databases & Tools", items: ["MySQL"] },
-    { title: "Frameworks & Libraries", items: ["Django", "Flask", "Numpy"] },
+    { title: "Databases & Tools", items: ["MySQL","RestApi"] },
+    { title: "Frameworks & Libraries", items: ["Django", "Flask", "Numpy", "Django Rest Framework"] },
   ],
   [
     // {
