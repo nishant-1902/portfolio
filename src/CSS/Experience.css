@@ -1,0 +1,36 @@
+.experience-card { background: rgba(255,255,255,0.03); border-radius: 16px; padding: 30px; }
+.experience-title { font-size: 2.25rem; font-weight: 600; color: #06b6d4; margin: 0 0 0.5rem; }
+.experience-subtitle { color: #9aa0a6; margin: 0 0 1rem; }
+.experience-introduction { color: #bbb; font-size: 14px; line-height: 1.6; max-width: 900px; margin: 0 0 24px; }
+
+.experience-role-card, .experience-highlight {
+  background: linear-gradient(145deg, rgba(20,20,20,0.9), rgba(10,10,10,0.9));
+  border: 1px solid rgba(0,255,255,0.1);
+  border-radius: 16px;
+  box-shadow: 0 0 20px rgba(0,255,255,0.08);
+}
+.experience-role-card { padding: 20px; }
+.experience-role-header { display: flex; justify-content: space-between; gap: 16px; padding-bottom: 16px; border-bottom: 1px solid rgba(0,255,255,0.1); }
+.experience-role-header h3 { color: #0ea5e9; font-size: 18px; margin: 0 0 6px; }
+.experience-company, .experience-role-meta span { display: flex; align-items: center; gap: 6px; color: #bbb; font-size: 14px; margin: 0; }
+.experience-role-meta { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+.experience-role-card h4 { color: #0ea5e9; font-size: 14px; margin: 20px 0 10px; }
+.experience-responsibilities { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 18px; list-style: none; padding: 0; margin: 0; }
+.experience-responsibilities li { display: flex; align-items: flex-start; gap: 7px; color: #bbb; font-size: 14px; line-height: 1.6; }
+.experience-responsibilities svg { color: #0ea5e9; flex-shrink: 0; margin-top: 4px; }
+.experience-tech { display: flex; flex-wrap: wrap; gap: 6px; }
+.experience-highlights { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 24px; }
+.experience-highlight { display: flex; min-height: 100px; flex-direction: column; justify-content: center; padding: 16px; text-align: center; }
+.experience-highlight strong { color: #0ea5e9; font-size: 18px; }
+.experience-highlight span { color: #bbb; font-size: 14px; margin-top: 4px; }
+
+@media (max-width: 760px) {
+  .experience-role-header { flex-direction: column; }
+  .experience-role-meta { align-items: flex-start; }
+  .experience-responsibilities { grid-template-columns: 1fr; }
+  .experience-highlights { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 480px) {
+  .experience-card { padding: 25px 20px; }
+  .experience-highlights { grid-template-columns: 1fr; }
+}

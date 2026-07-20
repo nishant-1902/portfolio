@@ -96,7 +96,7 @@ export default function Home() {
 
           {/* Typing Animated Text */}
           <p className="typing-effect">
-            Python Developer | Full Stack Developer | Backend Developer 
+            Python Developer | Python Full Stack Developer | Backend Developer 
           </p>
 
           {/* Profession Tags */}

@@ -56,10 +56,10 @@ export default function Resume() {
               👨‍💻 Nishant Jadhav
             </h3>
             <p style={{ margintop: 10, fontSize: 15, color: "#ccc" }}>
-              B.Tech — Computer Science And Engineering | D.I.E.T
+              Python Developer @ SSP Technology Pvt Ltd Pune
             </p>
             <p style={{ margin: "4px 0", fontSize: 14, color: "#aaa" }}>
-              📍 Satara, Maharashtra
+              📍 Pune, Maharashtra
             </p>
             <p style={{ margin: "4px 0", fontSize: 14, color: "#aaa" }}>
               ✉️ nishantjadhav1907@gmail.com | 📞 +91 8421390102
@@ -80,9 +80,7 @@ export default function Resume() {
           >
             <strong style={{ color: "#00b4ff" }}>Professional Summary:</strong>
             <p style={{ marginTop: 6, color: "#ccc" }}>
-              Backend Python Developer specializing in scalable web applications using Python, Django, and Django REST Framework.
-              Proficient in REST API development, database management, and backend architecture. Passionate about building secure,
-              efficient, and high-performance web applications
+              Python Developer with 1+ year of professional experience in developing secure and scalable web applications using Python, Django, and Django REST Framework. Skilled in REST API development, MySQL, SQLite, Git, GitHub, HTML, CSS, JavaScript, and Bootstrap. Experienced in designing backend systems, implementing authentication, optimizing database queries, debugging applications, and collaborating in Agile development environments. Passionate about writing clean, maintainable code and delivering reliable software solutions.
             </p>
           </motion.div>
         </motion.div>
@@ -227,7 +225,7 @@ export default function Resume() {
           }}
         >
           <iframe
-            src="/Nishant_Resume.pdf"
+            src="/Nishant_resume.pdf"
             title="Nishant Jadhav Resume"
             style={{
               width: "100%",
@@ -240,7 +238,7 @@ export default function Resume() {
 
         {/* Download Button */}
         <motion.a
-          href="/Nishant_Jadhav_Python.pdf"
+          href="/Nishant_resume.pdf"
           download
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}

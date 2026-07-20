@@ -4,11 +4,12 @@ import { motion, AnimatePresence } from "framer-motion";
 
 const links = [
   { label: "Home", to: "/" },
+  { label: "About", to: "/about" },
+  { label: "Experience", to: "/experience" },
   { label: "Projects", to: "/projects" },
   { label: "Skills", to: "/skills" },
   { label: "Certificates", to: "/certificates" },
   { label: "Resume", to: "/resume" },
-  { label: "About Me", to: "/about" },
   { label: "Contact", to: "/contact" },
 ];
 
@@ -67,7 +68,7 @@ export default function Navbar() {
           <div style={{ display: "flex", flexDirection: "column" }}>
             <h1 style={{ margin: 0, fontSize: 14 }}>Nishant Jadhav</h1>
             <div style={{ fontSize: 12, color: "var(--muted)" }}>
-              Python Backend Developer with 1+ Year of Professional Experience
+              1+ Year of Professional Experience as a Python Developer
             </div>
           </div>
         </div>

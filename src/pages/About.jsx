@@ -49,28 +49,49 @@ const AboutMe = () => {
         </h2>
 
         {/* --- Description --- */}
-        <p
-          style={{
-            fontSize: "1.1rem",
-            color: "rgba(255,255,255,0.85)",
-            marginBottom: "1rem",
-          }}
-        >
-          Hi, I’m <strong>Nishant Jadhav</strong> — a passionate{" "}
-          <strong>Python Full-Stack Developer</strong> and{" "}
-          <strong>Frontend enthusiast</strong> who loves turning ideas into fast, functional, and user-friendly applications. I enjoy building digital experiences that combine clean code, modern design, and real-world problem-solving.
-        </p>
+      <p
+  style={{
+    fontSize: "1.1rem",
+    color: "rgba(255,255,255,0.85)",
+    marginBottom: "1rem",
+  }}
+>
+  Hi, I’m <strong>Nishant Jadhav</strong> — a passionate{" "}
+  <strong>Python Developer</strong> with{" "}
+  <strong>1+ year of professional experience</strong> in developing secure and
+  scalable web applications. I enjoy building reliable backend solutions,
+  developing REST APIs, and creating responsive web applications that solve
+  real-world problems.
+</p>
 
-        <p style={{ fontSize: "1.1rem", color: "rgba(255,255,255,0.8)" }}>
-          I am a <strong>B.Tech graduate</strong> with hands-on experience in 
-          {" "}<strong>
-            Python, Django, Flask, HTML, CSS, JavaScript, Bootstrap, and responsive UI design.
-            </strong> Python, Django, Flask, HTML, CSS, JavaScript, Bootstrap, and responsive UI design. I enjoy working across the full development stack — from backend logic to polished, interactive frontends.
-        </p>
+<p
+  style={{
+    fontSize: "1.1rem",
+    color: "rgba(255,255,255,0.8)",
+    marginBottom: "1rem",
+  }}
+>
+  I am a <strong>B.Tech graduate</strong> with hands-on experience in{" "}
+  <strong>
+    Python, Django, Django REST Framework, Flask, MySQL, SQLite, HTML, CSS,
+    JavaScript, Bootstrap, Git, GitHub, and REST API Development.
+  </strong>{" "}
+  I specialize in building scalable backend applications, designing efficient
+  databases, implementing authentication, and writing clean, maintainable code
+  while creating responsive and user-friendly web interfaces.
+</p>
 
-        <p>
-          I’m currently looking for opportunities to collaborate, learn, and contribute to meaningful full-stack projects that make an impact
-        </p>
+<p
+  style={{
+    fontSize: "1.1rem",
+    color: "rgba(255,255,255,0.8)",
+  }}
+>
+  I'm passionate about continuous learning and solving real-world problems
+  through technology. I'm currently seeking opportunities to contribute to
+  innovative software projects, collaborate with talented teams, and grow as a{" "}
+  <strong>Python Developer</strong>.
+</p>
 
         {/* --- Education Section --- */}
         <motion.div
