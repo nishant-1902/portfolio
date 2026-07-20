@@ -225,7 +225,7 @@ export default function Resume() {
           }}
         >
           <iframe
-            src="/Nishant_resume.pdf"
+            src="/Nishant_Resume.pdf"
             title="Nishant Jadhav Resume"
             style={{
               width: "100%",
@@ -238,7 +238,7 @@ export default function Resume() {
 
         {/* Download Button */}
         <motion.a
-          href="/Nishant_resume.pdf"
+          href="/Nishant_Resume.pdf"
           download
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
