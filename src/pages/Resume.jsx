@@ -80,10 +80,9 @@ export default function Resume() {
           >
             <strong style={{ color: "#00b4ff" }}>Professional Summary:</strong>
             <p style={{ marginTop: 6, color: "#ccc" }}>
-              Aspiring Software Developer Intern with a strong interest in Python and web
-              development. Enjoys building useful applications, solving problems, and
-              working with teams. Always eager to learn new technologies and improve
-              skills to create user-friendly applications
+              Backend Python Developer specializing in scalable web applications using Python, Django, and Django REST Framework.
+              Proficient in REST API development, database management, and backend architecture. Passionate about building secure,
+              efficient, and high-performance web applications
             </p>
           </motion.div>
         </motion.div>
@@ -132,9 +131,8 @@ export default function Resume() {
         >
           <h4 style={{ fontSize: 20, color: "#00b4ff", marginBottom: 12 }}>💼 Projects</h4>
           <ul style={{ listStyle: "none", padding: 0, margin: 0, lineHeight: 1.8 }}>
-            <li>1️⃣ Blood Bank Management System</li>
+            <li>1️⃣ AI Shopping Assitant And Price Tracker</li>
             <li>2️⃣ College Management System</li>
-            <li>3️⃣ Currency Detector Using Colour Sensor & Raspberry Pi</li>
           </ul>
         </motion.div>
 
@@ -151,6 +149,9 @@ export default function Resume() {
               "Python",
               "Flask",
               "Django",
+              "DRF",
+              "RestApi",
+              "Git And GitHub",
               "Numpy",
               "HTML",
               "CSS",
@@ -226,7 +227,7 @@ export default function Resume() {
           }}
         >
           <iframe
-            src="/Nishant_Jadhav_Python.pdf"
+            src="/Nishant_Resume.pdf"
             title="Nishant Jadhav Resume"
             style={{
               width: "100%",

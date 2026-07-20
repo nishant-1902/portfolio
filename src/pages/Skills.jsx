@@ -9,10 +9,12 @@ const SKILLS = [
   { name: "CSS", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" },
   { name: "JavaScript", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" },
   { name: "MySQL", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" },
-  { name: "Flask", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" },
-  { name: "Django", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" },
+  { name: "Flask", logo: "https://cdn.simpleicons.org/flask/ffffff" },
+  { name: "Django", logo: "https://cdn.simpleicons.org/django/ffffff" },
   { name: "Numpy", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-plain-wordmark.svg" },
-  { name: "DRF", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/djangorest/djangorest-line-wordmark.svg" }
+  { name: "DRF", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/djangorest/djangorest-original.svg"},
+  { name: "GitHub", logo: "https://cdn.simpleicons.org/github/white"},
+
   
 ];
 
@@ -22,7 +24,7 @@ const ROWS = [
   [
     { title: "Programming Languages", items: ["Python", "Basic Java"] },
     { title: "Web Technologies", items: ["HTML", "CSS", "JavaScript", "BootStrap"] },
-    { title: "Databases & Tools", items: ["MySQL","RestApi"] },
+    { title: "Databases & Tools", items: ["MySQL","RestApi","Git and GitHub"] },
     { title: "Frameworks & Libraries", items: ["Django", "Flask", "Numpy", "Django Rest Framework"] },
   ],
   [

@@ -4,28 +4,20 @@ import { Github, ExternalLink } from 'lucide-react'
 
 const PROJECTS = [
   {
-    title: 'Blood Bank Management System',
-    desc: 'A Blood Bank Management System is a software/application used to manage all blood bank work in a digital way. It helps the blood bank staff to store donor details, manage blood stock, handle blood requests, and keep record of issued blood easily and safely.',
-    ss: '/bbms.jpg',
-    tech: ['Python', 'Flask', 'SQLite3',],
+    title: 'AI Shopping Assistant and Price Tracker System',
+    desc: "I developed an AI Shopping Assistant using Django. It helps users search Amazon products, track prices, receive price-drop alerts, and get AI-based shopping recommendations using Gemini AI.",
+    ss: '/ai.png',
+    tech: ['Python', 'Django','DRF','RapidAPI','RestAPI','Gemini AI Api','HTML','CSS','JavaScript', 'SQLite3',],
     live: '#',
-    code: 'https://github.com/nishant-1902/Flask_Blood_Bank_App'
+    code: 'https://github.com/nishant-1902/AI-Shopping-Assistant'
   },
   {
   title: 'College Management System',
   desc: 'Developed a full-stack College Management System using Django that automates academic and administrative tasks such as student management, staff management, attendance tracking, result management, and notifications with role-based access control.',
   ss: '/cms.png',
-  tech: ['Python', 'Django Framework', 'Django ORM', 'SQLite3'],
+  tech: ['Python', 'Django', 'DRF','HTML','CSS','JavaScript','Bootstarp', 'SQLite3'],
   live: '#',
-  code: '#'
-  },
-  {
-  title: 'Currency Detector using Colour Sensor & Raspberry Pi',
-  desc: 'Currency Detector using Colour Sensor & Raspberry Pi is a project in which I built a system to detect Indian currency notes using a colour sensor connected to a Raspberry Pi. The complete system was developed using Python, where the sensor reads the colour values of the currency note and based on those values the program identifies the correct denomination',
-  ss: '/iot.webp',
-  tech: ['Python', 'Colour Sensor', 'Raspberry Pi', 'Pyttsx3'],
-  live: '#',
-  code: '#'
+  code: 'https://github.com/nishant-1902/CMS'
   },
   
 ]
