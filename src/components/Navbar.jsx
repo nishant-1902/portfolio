@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from "react";
+import React, { useEffect, useState } from "react";
 import { NavLink } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 
@@ -15,27 +15,25 @@ const links = [
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
-  const [showButton, setShowButton] = useState(false);
-  const navRef = useRef(null);
-  const linksRef = useRef(null);
-
-  // Check if links overflow nav width (to show hamburger)
-  const checkOverflow = () => {
-    if (!navRef.current || !linksRef.current) return;
-    setShowButton(linksRef.current.scrollWidth > navRef.current.offsetWidth);
-  };
+  const [showButton, setShowButton] = useState(() => window.innerWidth <= 1100);
 
   useEffect(() => {
-    checkOverflow();
-    window.addEventListener("resize", checkOverflow);
-    return () => window.removeEventListener("resize", checkOverflow);
+    const updateMenu = () => {
+      const compact = window.innerWidth <= 1100;
+      setShowButton(compact);
+      if (!compact) setIsOpen(false);
+    };
+
+    updateMenu();
+    window.addEventListener("resize", updateMenu);
+    return () => window.removeEventListener("resize", updateMenu);
   }, []);
 
   return (
     <>
       {/* --- Navbar --- */}
       <nav
-        ref={navRef}
+        className="nav"
         style={{
           position: "sticky",
           top: 0,
@@ -51,7 +49,7 @@ export default function Navbar() {
         }}
       >
         {/* Logo */}
-        <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
+        <div className="nav-brand" style={{ display: "flex", alignItems: "center", gap: 12 }}>
           <motion.div
             className="logo"
             initial={{ scale: 0 }}
@@ -67,7 +65,7 @@ export default function Navbar() {
           </motion.div>
           <div style={{ display: "flex", flexDirection: "column" }}>
             <h1 style={{ margin: 0, fontSize: 14 }}>Nishant Jadhav</h1>
-            <div style={{ fontSize: 12, color: "var(--muted)" }}>
+            <div className="nav-tagline" style={{ fontSize: 12, color: "var(--muted)" }}>
               1+ Year of Professional Experience as a Python Developer
             </div>
           </div>
@@ -75,7 +73,6 @@ export default function Navbar() {
 
         {/* Desktop links */}
         <div
-          ref={linksRef}
           style={{
             display: showButton ? "none" : "flex",
             justifyContent: "center",

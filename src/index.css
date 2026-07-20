@@ -358,3 +358,89 @@ form h3 {
   background-color: #ff4c4c;
   color: #0b0e14;
 }
+
+/* Responsive safeguards. Desktop values above remain the source of truth. */
+html, body { max-width: 100%; overflow-x: hidden; }
+img, svg, iframe { max-width: 100%; }
+img { height: auto; }
+button, input, textarea, select { max-width: 100%; font: inherit; }
+p, h1, h2, h3, h4, li, a, span, strong { overflow-wrap: anywhere; }
+
+@media (max-width: 1024px) {
+  .container { margin: 24px auto; padding-inline: 20px; }
+  .projects-grid { grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)) !important; }
+  .certs-grid { grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)) !important; }
+  .experience-role-header { flex-wrap: wrap; }
+  .resume-profile > *, .profile-summary { max-width: 100% !important; }
+}
+
+@media (max-width: 767px) {
+  .nav { padding: .75rem 1rem !important; gap: .75rem; }
+  .nav-brand { min-width: 0; }
+  .nav-brand > div:last-child { min-width: 0; }
+  .nav-tagline { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+  .container { width: 100%; margin: 18px auto; padding-inline: 14px; }
+  .card, .experience-card, .resume-card { padding: 20px !important; }
+  .home-section { padding: 2rem 1rem 1rem; gap: 2rem; }
+  .home-top { gap: 1.5rem; }
+  .photo-container { flex-basis: 100%; }
+  .home-info { min-width: 0; width: 100%; text-align: center; }
+  .home-title { font-size: clamp(2rem, 10vw, 3rem); }
+  .typing-effect { max-width: 100%; white-space: normal; border-right: 0; animation: none; }
+  .profession-tags, .info-cards { justify-content: center; }
+  .info-card { min-width: min(180px, 100%); flex: 1 1 180px; }
+  .quick-links-list { gap: 1rem; }
+
+  .projects-grid { gap: 16px !important; grid-template-columns: 1fr !important; }
+  .project-card { min-width: 0; }
+  .project-card .ss, .project-card .ss img { height: auto !important; aspect-ratio: 16 / 10; }
+  .project-card [style*="justify-content: flex-end"] { justify-content: flex-start !important; flex-wrap: wrap; }
+
+  .skills-container { padding-inline: 0; }
+  .skills-stage { width: calc(100% - 28px) !important; height: 320px !important; margin-bottom: 40px !important; }
+  .skill-circle { width: 72px !important; height: 72px !important; }
+  .skill-circle img { width: 30px !important; height: 30px !important; }
+  .skills-table { margin-top: 30px; gap: 20px; }
+  .skills-row { gap: 16px; }
+  .skill-box { width: min(300px, calc(100vw - 28px)); }
+
+  .experience-title { font-size: 1.8rem; }
+  .experience-role-card { padding: 16px; }
+  .experience-role-meta span { align-items: flex-start; }
+  .experience-highlights { gap: 12px; }
+
+  .resume-container { padding-block: 28px !important; }
+  .resume-profile, .resume-section { padding: 16px !important; }
+  .resume-profile { gap: 16px !important; }
+  .profile-info h3 { font-size: 1.4rem !important; }
+  .profile-summary { padding: 14px !important; }
+  .resume-links { justify-content: flex-start !important; flex-wrap: wrap; gap: 14px !important; }
+  .resume-pdf iframe { height: auto !important; aspect-ratio: 8.5 / 11; display: block; }
+
+  .about-container { padding: 2rem 1rem !important; }
+  .about-card { padding: 2rem 1.25rem !important; }
+  .edu-card { align-items: flex-start !important; padding: 1.25rem !important; }
+  .edu-card svg { flex: 0 0 auto; width: 30px; }
+
+  .contact-section { padding: 2rem 1rem 3rem; }
+  .contact-title { font-size: clamp(2rem, 9vw, 2.6rem); }
+  .contact-links { gap: 16px; }
+  .social-icon { width: 52px; height: 52px; }
+}
+
+@media (max-width: 480px) {
+  .nav { padding-inline: .75rem !important; }
+  .brand .logo, .logo { font-size: 1.2rem !important; }
+  .nav-tagline { max-width: 210px; }
+  .hero-photo, .photo-frame { width: 230px; height: 230px; }
+  .photo-ring { width: 255px; height: 255px; }
+  .profession-tag { padding: 7px 12px; font-size: .88rem; }
+  .info-cards { width: 100%; }
+  .info-card { flex-basis: 100%; }
+  .certs-grid { gap: 14px !important; }
+  .cert.card { padding: 14px !important; }
+  .experience-highlights { grid-template-columns: 1fr; }
+  .experience-role-meta span { font-size: 13px; }
+  .contact-form { width: 100%; }
+}

@@ -5,6 +5,7 @@ import { FaUniversity, FaSchool, FaGraduationCap } from "react-icons/fa";
 const AboutMe = () => {
   return (
     <div
+      className="about-container"
       style={{
         minHeight: "100vh",
         width: "100%",
@@ -19,6 +20,7 @@ const AboutMe = () => {
     >
       {/* --- About Me + Education Section --- */}
       <motion.div
+        className="about-card"
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.4, duration: 0.8 }}
@@ -95,6 +97,7 @@ const AboutMe = () => {
 
         {/* --- Education Section --- */}
         <motion.div
+          className="education-section"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.8, duration: 0.8 }}
@@ -114,6 +117,7 @@ const AboutMe = () => {
           </h3>
 
           <div
+            className="education-cards"
             style={{
               display: "flex",
               flexDirection: "column",
@@ -122,6 +126,7 @@ const AboutMe = () => {
           >
             {/* --- Education Card 1 --- */}
             <motion.div
+              className="edu-card"
               whileHover={{
                 scale: 1.02,
                 boxShadow: "0 0 25px rgba(0,255,200,0.15)",
@@ -167,6 +172,7 @@ const AboutMe = () => {
 
             {/* --- Education Card 2 --- */}
             <motion.div
+              className="edu-card"
               whileHover={{
                 scale: 1.02,
                 boxShadow: "0 0 25px rgba(0,255,200,0.15)",
@@ -211,6 +217,7 @@ const AboutMe = () => {
 
             {/* --- Education Card 3 --- */}
             <motion.div
+              className="edu-card"
               whileHover={{
                 scale: 1.02,
                 boxShadow: "0 0 25px rgba(0,255,200,0.15)",

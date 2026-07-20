@@ -3,9 +3,9 @@ import { motion } from "framer-motion";
 
 export default function Resume() {
   return (
-    <section className="container" style={{ padding: "60px 0" }}>
+    <section className="container resume-container" style={{ padding: "60px 0" }}>
       <motion.div
-        className="card"
+        className="card resume-card"
         initial={{ opacity: 0, y: 40 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8 }}
@@ -40,6 +40,7 @@ export default function Resume() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.4 }}
+          className="resume-profile"
           style={{
             display: "flex",
             justifyContent: "space-between",
@@ -51,7 +52,7 @@ export default function Resume() {
             borderRadius: 12,
           }}
         >
-          <div>
+          <div className="profile-info">
             <h3 style={{ fontSize: 24, color: "#00b4ff", marginBottom: 4 }}>
               👨‍💻 Nishant Jadhav
             </h3>
@@ -67,6 +68,7 @@ export default function Resume() {
           </div>
 
           <motion.div
+            className="profile-summary"
             whileHover={{ scale: 1.05 }}
             style={{
               background: "linear-gradient(135deg, #00b4ff44, #0b0b0b)",
@@ -90,6 +92,7 @@ export default function Resume() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.6 }}
+          className="resume-section"
           style={{
             marginTop: 40,
             border: "1px solid rgba(255,255,255,0.1)",
@@ -125,6 +128,7 @@ export default function Resume() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.8 }}
+          className="resume-section resume-projects"
           style={{ marginTop: 40 }}
         >
           <h4 style={{ fontSize: 20, color: "#00b4ff", marginBottom: 12 }}>💼 Projects</h4>
@@ -139,6 +143,7 @@ export default function Resume() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 1 }}
+          className="resume-section resume-skills"
           style={{ marginTop: 40 }}
         >
           <h4 style={{ fontSize: 20, color: "#00b4ff", marginBottom: 12 }}>⚙️ Skills</h4>
@@ -182,6 +187,7 @@ export default function Resume() {
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 1.4 }}
+          className="resume-links"
           style={{
             display: "flex",
             justifyContent: "center",
@@ -217,6 +223,7 @@ export default function Resume() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 1.2 }}
+          className="resume-pdf"
           style={{
             marginTop: 50,
             borderRadius: 12,
