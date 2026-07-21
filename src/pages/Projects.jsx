@@ -8,7 +8,7 @@ const PROJECTS = [
     desc: "I developed an AI Shopping Assistant using Django. It helps users search Amazon products, track prices, receive price-drop alerts, and get AI-based shopping recommendations using Gemini AI.",
     ss: '/ai.png',
     tech: ['Python', 'Django','DRF','RapidAPI','RestAPI','Gemini AI Api','HTML','CSS','JavaScript', 'SQLite3',],
-    live: '#',
+    live: 'https://ai-shopping-assistant-g3zg.onrender.com/',
     code: 'https://github.com/nishant-1902/AI-Shopping-Assistant'
   },
   {
@@ -16,7 +16,7 @@ const PROJECTS = [
   desc: 'Developed a full-stack College Management System using Django that automates academic and administrative tasks such as student management, staff management, attendance tracking, result management, and notifications with role-based access control.',
   ss: '/cms.png',
   tech: ['Python', 'Django', 'DRF','HTML','CSS','JavaScript','Bootstarp', 'SQLite3'],
-  live: '#',
+  live: 'https://cms-f3j5.onrender.com/',
   code: 'https://github.com/nishant-1902/CMS'
   },
   
